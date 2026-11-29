@@ -48,3 +48,8 @@ I'm a Computer Science student, expecting to graduate in 2028.
 **🛠️ Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github" alt="Git, GitHub">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khattakahmad18/khattakahmad18/output/snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/khattakahmad18/khattakahmad18/output/snake.svg" width="100%">
+</picture>
